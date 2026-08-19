@@ -1,0 +1,13 @@
+SAMPLE OUTPUT
+
+You: hello
+Bot: Hello! Nice to meet you. How can I help you?
+
+You: how are you
+Bot: I'm doing great! Thanks for asking.
+
+You: what is AI
+Bot: Artificial Intelligence enables computers to perform tasks that normally require human intelligence.
+
+You: bye
+Bot: Goodbye! Have a great day!

@@ -1,0 +1,32 @@
+DECODELABS INDUSTRIAL TRAINING
+ARTIFICIAL INTELLIGENCE – PROJECT 1
+
+PROJECT TITLE: RULE-BASED AI CHATBOT
+
+1. OBJECTIVE
+Create a simple rule-based chatbot that responds to predefined user inputs.
+
+2. REQUIREMENTS
+The chatbot handles greetings and exit commands, uses if-else logic for
+responses, and runs in a continuous loop.
+
+3. TECHNOLOGY USED
+Python 3. No external libraries are required.
+
+4. WORKING
+The program accepts input from the user, converts it to lowercase, checks it
+against predefined conditions, and prints the matching response. A while loop
+keeps the conversation running. The break statement ends the loop when an exit
+command is entered.
+
+5. FEATURES
+- Greeting handling
+- Basic conversational responses
+- AI and Python information
+- Continuous conversation
+- Exit commands
+- Default response for unknown inputs
+
+6. CONCLUSION
+This project demonstrates basic rule-based artificial intelligence through
+control flow, decision-making, user input, and continuous interaction.
